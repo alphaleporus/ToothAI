@@ -156,3 +156,10 @@ images only: crop or cover any name, date or ID printed on a radiograph.
 - Photo models: AlphaDent (Apache-2.0), the AKU intraoral caries dataset (CC BY 4.0) and DentalAI
   (CC BY 4.0); attributions in [`photo_screening/MODEL_CARD.md`](photo_screening/MODEL_CARD.md).
 - Fonts: Plus Jakarta Sans and JetBrains Mono, SIL Open Font Licence (`static/fonts/`).
+
+## People
+
+Built by Gaurav Sharma, Navya Khanna and Divyansh Raj, guided by Prof. Nisha Auti (Bharati Vidyapeeth College
+of Engineering, Pune). The app was trialled for testing at Bharati Vidyapeeth Dental College & Hospital, Pune.
+That was a trial, not a clinical validation. The software is registered with the Copyright Office, Government
+of India (SW-2026024090).
