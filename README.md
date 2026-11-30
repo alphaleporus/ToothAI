@@ -159,7 +159,8 @@ images only: crop or cover any name, date or ID printed on a radiograph.
 
 ## People
 
-Built by Gaurav Sharma, Navya Khanna and Divyansh Raj, guided by Prof. Nisha Auti (Bharati Vidyapeeth College
-of Engineering, Pune). The app was trialled for testing at Bharati Vidyapeeth Dental College & Hospital, Pune.
+Led by Gaurav Sharma, with Navya Khanna and Divyansh Raj, under the guidance of Prof. Dr. Sandeep B. Vanjale
+(Head of Department) and Prof. Nisha Auti, Bharati Vidyapeeth College of Engineering, Pune. Built with dentists from
+Bharati Vidyapeeth Dental College & Hospital, Pune, where the app was trialled for testing.
 That was a trial, not a clinical validation. The software is registered with the Copyright Office, Government
 of India (SW-2026024090).
